@@ -1,0 +1,9 @@
+2026-11-28T09:00:00+00:00 demo sshd[1001]: Failed password for analyst from 192.0.2.10 port 52001 ssh2
+2026-11-28T09:00:01+00:00 demo sshd[1001]: pam_unix(sshd:auth): authentication failure; rhost=192.0.2.10 user=analyst
+2026-11-28T09:00:05+00:00 demo sshd[1002]: Failed password for analyst from 192.0.2.10 port 52002 ssh2
+2026-11-28T09:00:10+00:00 demo sshd[1003]: Failed password for analyst from 192.0.2.10 port 52003 ssh2
+2026-11-28T09:00:15+00:00 demo sshd[1004]: Failed password for analyst from 192.0.2.10 port 52004 ssh2
+2026-11-28T09:00:20+00:00 demo sshd[1005]: Failed password for analyst from 192.0.2.10 port 52005 ssh2
+2026-11-28T09:00:25+00:00 demo sshd[1006]: Accepted publickey for analyst from 192.0.2.10 port 52006 ssh2
+2026-11-28T09:01:00+00:00 demo sshd[1007]: Invalid user unknown from 192.0.2.20 port 52007
+2026-11-28T09:02:00+00:00 demo sshd[1008]: Accepted publickey for operator from 192.0.2.30 port 52008 ssh2

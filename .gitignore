@@ -1,0 +1,22 @@
+/.venv/
+/data/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+*.sqlite3*
+!.env.example
+.coverage*
+htmlcov/
+*.zip
+
+# Local data, credentials and build leftovers
+*.pem
+*.key
+*.pcap
+*.pcapng
+*.sqlite*
+*.db*
+*.py[cod]
+.mypy_cache/
+*.bak

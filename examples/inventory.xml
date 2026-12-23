@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<nmaprun><host><status state="up"/><address addr="192.0.2.8" addrtype="ipv4"/>
+<hostnames><hostname name="demo.example"/></hostnames>
+<ports><port protocol="tcp" portid="443"><state state="open"/><service name="https"/></port></ports>
+</host></nmaprun>

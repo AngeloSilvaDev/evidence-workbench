@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar · Evidence Workbench</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="main">
+    <section class="panel operator-login">
+      <h1>Evidence Workbench</h1>
+      <p class="hint">Acesso local à análise de evidências</p>
+      {% if error %}<p role="alert" class="error">{{ error }}</p>{% endif %}
+      <form method="post" action="{{ url_for('operator_login') }}">
+        <label for="token">Credencial do operador</label>
+        <input type="password" id="token" name="token" autocomplete="current-password" required>
+        <button type="submit" class="primary">Entrar</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
