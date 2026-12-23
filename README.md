@@ -92,7 +92,7 @@ This standalone defensive edition of Cyber AI Assistant uses Flask, Jinja, SQLit
 
 ## Version
 
-0.1.1
+0.1.2
 
 ## Screenshot
 
